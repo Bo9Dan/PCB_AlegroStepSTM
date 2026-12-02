@@ -1,0 +1,41 @@
+# Altium generated and local files
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.PrjPcbStructure_Debug
+*.PrjPcbLocal
+*.SchDocPreview
+*.PcbDocPreview
+*.SchLibPreview
+*.PcbLibPreview
+*.LOG
+*.LCK
+*.bak
+*.tmp
+*.~*
+
+# Local engineering reports; some contain machine/network paths
+/PCB_AlegroStepSTM/AllegroLTC4365Revision.json
+/PCB_AlegroStepSTM/CompactAllSheetsRestoration.json
+/PCB_AlegroStepSTM/CompactRCValidation.json
+/PCB_AlegroStepSTM/DriverProtectionRevision.json
+/PCB_AlegroStepSTM/LibraryValidation.json
+/PCB_AlegroStepSTM/McuGroupingValidation.json
+/PCB_AlegroStepSTM/McuPartsValidation.json
+/PCB_AlegroStepSTM/PatternUpdateState.json
+/PCB_AlegroStepSTM/PowerCompletionRevision.json
+/PCB_AlegroStepSTM/RestoreRCGeometry.json
+
+# OS/editor files and local credentials
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,15 @@
+# Preserve native Altium binary files byte-for-byte
+* text=auto
+*.md text eol=lf
+*.csv text
+*.json text
+*.PrjPcb text eol=crlf
+*.Harness text eol=crlf
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.IntLib binary
+*.STEP binary
+*.step binary
+*.stp binary

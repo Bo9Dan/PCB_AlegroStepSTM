@@ -1,0 +1,63 @@
+﻿Previous Symbol,Canonical Symbol,Migration Status,Manufacturer Part Number
+R_1k,R_1k_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071KL
+R_1M,R_1M_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071ML
+C_1uF,C_1uF_10%_16V_0603,Compatibility alias; placed SchDoc unchanged,C0603C105K4RACTU
+C_4n7,C_4.7nF_10%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C472K5RACTU
+C_4u7,C_4.7uF_10%_16V_0805,Compatibility alias; placed SchDoc unchanged,C0805C475K4RACTU
+D_LED,,Draft; exact part selection pending,
+R_10k,R_10k_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-0710KL
+F_Fuse,F_PTC_0.75A_30V_1812,Compatibility alias; placed SchDoc unchanged,MF-MSMF075/30-2
+C_100nF,C_100nF_10%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C104K5RACTU
+C_2u2_25V,,Draft; exact part selection pending,
+J_SWD_1x5,J_Header_1x05_2.54mm_THT,Compatibility alias; placed SchDoc unchanged,61300511121
+Q_AO3401A,Q_PMOS_30V_SOT-23_AO3401A,Compatibility alias; placed SchDoc unchanged,AO3401A
+C_27pF_C0G,C_27pF_5%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C270J5GACTU
+D_SMAJ9_0A,D_TVS_9V_SMA_SMAJ9.0A,Compatibility alias; placed SchDoc unchanged,SMAJ9.0A
+J_MOTOR_4P,J_JST_B4B-XH-A_LF_SN,Compatibility alias; placed SchDoc unchanged,B4B-XH-A(LF)(SN)
+J_POWER_2P,J_1711725,Compatibility alias; placed SchDoc unchanged,1711725
+J_UART_1x3,J_Header_1x03_2.54mm_THT,Compatibility alias; placed SchDoc unchanged,61300311121
+R_1k5_1pct,R_1k5_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071K5L
+R_47k_1pct,Needs engineering selection; do not replace precision/value automatically,Deferred by user; original stream preserved byte-for-byte,
+R_5k1_1pct,R_5k1_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-075K1L
+R_68k_1pct,Needs engineering selection; do not replace precision/value automatically,Deferred by user; original stream preserved byte-for-byte,
+R_Resistor,,Draft; exact part selection pending,
+C_100nF_25V,C_100nF_10%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C104K5RACTU
+C_Capacitor,,Draft; exact part selection pending,
+R_10k_0p1pct,Needs engineering selection; do not replace precision/value automatically,Deferred by user; original stream preserved byte-for-byte,
+R_27k_0p1pct,,Draft; exact part selection pending,
+SW_Switch_NO,SW_SPST_6x6x4.3mm,Compatibility alias; placed SchDoc unchanged,PTS645SM43SMTR92 LFS
+C_1nF_Initial,,Draft; exact part selection pending,
+C_EEU_FR1E101,C_100uF_20%_25V_Radial6.3,Compatibility alias; placed SchDoc unchanged,EEU-FR1E101
+D_SS14_E3_61T,D_Schottky_40V_1A_SMA,Compatibility alias; placed SchDoc unchanged,SS14-E3/61T
+R_36k5_0p1pct,,Draft; exact part selection pending,
+C_10uF_X7R_10V,,Draft; exact part selection pending,
+J_JST_B4B_XH_A,J_JST_B4B-XH-A_LF_SN,Compatibility alias; placed SchDoc unchanged,B4B-XH-A(LF)(SN)
+J_USB4105-GF-A,J_USB-C_USB4105-GF-A,Compatibility alias; placed SchDoc unchanged,USB4105-GF-A
+R_ERJ_8BQFR47V,R_0R47_1%_0.5W_1206,Compatibility alias; placed SchDoc unchanged,ERJ-8BQFR47V
+D_LTST_C190KGKT,D_LED_Green_0603,Compatibility alias; placed SchDoc unchanged,LTST-C190KGKT
+D_LTST_C190KRKT,D_LED_Red_0603,Compatibility alias; placed SchDoc unchanged,LTST-C190KRKT
+FB_Ferrite_Bead,FB_BLM21PG221SN1D,Compatibility alias; placed SchDoc unchanged,BLM21PG221SN1D
+U_TPS259470ARPW,U_TPS259470ARPWR,Compatibility alias; placed SchDoc unchanged,TPS259470ARPWR
+D_Schottky_Diode,D_Schottky_40V_1A_SMA,Compatibility alias; placed SchDoc unchanged,SS14-E3/61T
+R_RC0603FR-071KL,R_1k_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071KL
+R_RC0603FR-071ML,R_1M_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071ML
+F_MF_MSMF075_30_2,F_PTC_0.75A_30V_1812,Compatibility alias; placed SchDoc unchanged,MF-MSMF075/30-2
+J_PHOENIX_1711725,J_1711725,Compatibility alias; placed SchDoc unchanged,1711725
+J_SWD_61300511121,J_Header_1x05_2.54mm_THT,Compatibility alias; placed SchDoc unchanged,61300511121
+R_RC0603FR-0710KL,R_10k_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-0710KL
+R_RC0603FR-0715KL,R_15k_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-0715KL
+R_RC0603FR-071K5L,R_1k5_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-071K5L
+R_RC0603FR-075K1L,R_5k1_1%_0.1W_0603,Compatibility alias; placed SchDoc unchanged,RC0603FR-075K1L
+C_C0603C104K5RACTU,C_100nF_10%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C104K5RACTU
+C_C0603C105K4RACTU,C_1uF_10%_16V_0603,Compatibility alias; placed SchDoc unchanged,C0603C105K4RACTU
+C_C0603C270J5GACTU,C_27pF_5%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C270J5GACTU
+C_C0603C472K5RACTU,C_4.7nF_10%_50V_0603,Compatibility alias; placed SchDoc unchanged,C0603C472K5RACTU
+C_C0805C475K4RACTU,C_4.7uF_10%_16V_0805,Compatibility alias; placed SchDoc unchanged,C0805C475K4RACTU
+J_UART_61300311121,J_Header_1x03_2.54mm_THT,Compatibility alias; placed SchDoc unchanged,61300311121
+R_3k32_Provisional,,Draft; exact part selection pending,
+SW_PTS645SM43SMTR92,SW_SPST_6x6x4.3mm,Compatibility alias; placed SchDoc unchanged,PTS645SM43SMTR92 LFS
+D_TVS_Unidirectional,D_TVS_9V_SMA_SMAJ9.0A,Compatibility alias; placed SchDoc unchanged,SMAJ9.0A
+C_Capacitor_Polarized,,Draft; exact part selection pending,
+Y_ABM3-8.000MHZ-D2Y-T,Y_8MHz_18pF_5032,Deferred by user; original stream preserved byte-for-byte,
+Y_ABM3-8_000MHZ-D2Y-T,Y_8MHz_18pF_5032,Compatibility alias; placed SchDoc unchanged,ABM3-8.000MHZ-D2Y-T
+C_10uF_16V_Polarized_Initial,,Draft; exact part selection pending,
