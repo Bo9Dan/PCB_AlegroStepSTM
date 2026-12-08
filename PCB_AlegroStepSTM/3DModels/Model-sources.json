@@ -1,0 +1,20 @@
+[
+  {
+    "part": "61300311121",
+    "footprint": "HDR254P_1X3_W61300311121",
+    "filename": "61300311121.step",
+    "sha256": "fd833262fe4ed2ea9415bd742602dbb69b78bf46a3779289540c20dfc545efcd",
+    "model_id": "{900F7C37-0F2F-453B-B372-C622A63716FA}",
+    "source": "https://github.com/WurthElektronik/Altium-Library/blob/master/Database%20Libraries/Footprints/WR-PHD_Pin%20Header.PcbLib",
+    "alignment": "Manufacturer 3D rotation and Z offset retained; all footprint pad numbers and XY coordinates match within 0.00000254mm"
+  },
+  {
+    "part": "61300511121",
+    "footprint": "HDR254P_1X5_W61300511121",
+    "filename": "61300511121.step",
+    "sha256": "cf81f564cb42f58b93f31e584ccc1889fc04e292111267e7b1c7134b2d324439",
+    "model_id": "{B1FAA726-AEB7-491E-98CD-0651080AB3C0}",
+    "source": "https://github.com/WurthElektronik/Altium-Library/blob/master/Database%20Libraries/Footprints/WR-PHD_Pin%20Header.PcbLib",
+    "alignment": "Manufacturer 3D rotation and Z offset retained; all footprint pad numbers and XY coordinates match within 0.00000254mm"
+  }
+]

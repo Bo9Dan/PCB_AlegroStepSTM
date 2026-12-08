@@ -1,0 +1,46 @@
+[
+  {
+    "part": "MF-MSMF160/24X-2",
+    "file": "\\\\192.168.41.1\\ShareVFolder\\Altium\\PCB_ALLEGRO_STM\\PCB\\PCB_AlegroStepSTM\\3DModels\\OtherSources\\MF-MSMF160_24X.stp",
+    "source": "https://www.bourns.com/engineering/MF-MSMF/MF-MSMF160_24X.stp",
+    "source_type": "Manufacturer STEP; -2 is packaging suffix",
+    "sha256": "b561bc7163d1f22d26d72963518e92dcb350936d7a6c4fc907422daf19925652",
+    "bounds_mm": [
+      -1.62,
+      0.0,
+      -2.3,
+      1.62,
+      1.15,
+      2.3
+    ],
+    "dimensions_mm": [
+      3.24,
+      1.15,
+      4.6
+    ],
+    "solids": 1,
+    "check": "STEP and solid geometry PASS"
+  },
+  {
+    "part": "1711725",
+    "file": "\\\\192.168.41.1\\ShareVFolder\\Altium\\PCB_ALLEGRO_STM\\PCB\\PCB_AlegroStepSTM\\3DModels\\OtherSources\\1711725.stp",
+    "source": "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-3-2-508-1711725",
+    "source_type": "Manufacturer simplified STEP; CAD data download",
+    "sha256": "38082544220d872392e41621f02465ebc8078455768417fac7351a1ce0eb1872",
+    "bounds_mm": [
+      -0.569999999999434,
+      -0.059999999999963305,
+      -5.000000000000002,
+      10.1600000000008,
+      11.1200000000004,
+      18.3000090650346
+    ],
+    "dimensions_mm": [
+      10.730000000000233,
+      11.180000000000364,
+      23.3000090650346
+    ],
+    "solids": 7,
+    "check": "STEP and solid geometry PASS"
+  }
+]

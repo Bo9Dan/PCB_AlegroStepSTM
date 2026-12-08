@@ -1,0 +1,56 @@
+[
+  {
+    "part": "A3906SESTR-T",
+    "code": "C86274",
+    "model": "QFN-20_L4.0-W4.0-H0.8-P0.50",
+    "uuid": "944af057ae8c4b3488c42a326ffe13e4",
+    "source": "https://www.lcsc.com/product-detail/C86274.html",
+    "published_model_url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/944af057ae8c4b3488c42a326ffe13e4",
+    "bytes": 2123906,
+    "file": "\\\\192.168.41.1\\ShareVFolder\\Altium\\PCB_ALLEGRO_STM\\PCB\\PCB_AlegroStepSTM\\3DModels\\OtherSources\\A3906SESTR-T_EasyEDA.step",
+    "dimensions_mm": [
+      4.020000000000069,
+      4.02000000000007,
+      0.8300001
+    ],
+    "bounds_mm": [
+      -2.0100000000000344,
+      -2.010000000000035,
+      0.010000000000000026,
+      2.0100000000000344,
+      2.010000000000035,
+      0.8400001
+    ],
+    "solids": 21,
+    "sha256": "c4731387ea33e4e00f6997697bdc516af29a6d6dc70982238f2aed9a541697c3",
+    "check": "STEP read and solid geometry PASS",
+    "source_type": "EasyEDA/LCSC assigned generic package; not verified manufacturer-authored"
+  },
+  {
+    "part": "SMAJ12CA",
+    "code": "C83267",
+    "model": "SMA_L4.3-W2.5-H2.1-LS5.0",
+    "uuid": "d159c8dac9ca49b2b6e66bfcc39d9e99",
+    "source": "https://www.lcsc.com/product-detail/C83267.html",
+    "published_model_url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/d159c8dac9ca49b2b6e66bfcc39d9e99",
+    "bytes": 1890693,
+    "file": "\\\\192.168.41.1\\ShareVFolder\\Altium\\PCB_ALLEGRO_STM\\PCB\\PCB_AlegroStepSTM\\3DModels\\OtherSources\\SMAJ12CA_EasyEDA.step",
+    "dimensions_mm": [
+      5.199999999999973,
+      2.5000002,
+      2.100000099999984
+    ],
+    "bounds_mm": [
+      -2.5999999999999863,
+      -1.2500001,
+      -0.09999999999998319,
+      2.5999999999999863,
+      1.2500001,
+      2.0000001000000007
+    ],
+    "solids": 14,
+    "sha256": "d0c60a46bafb1d018c8adbb21e963ea658579e0245910440261996d0844a1838",
+    "check": "STEP read and solid geometry PASS",
+    "source_type": "EasyEDA/LCSC assigned generic package; not verified manufacturer-authored"
+  }
+]

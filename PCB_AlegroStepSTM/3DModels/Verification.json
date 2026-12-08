@@ -1,0 +1,21 @@
+{
+  "checked_STEP_models": 36,
+  "read_with": "OpenCascade STEPControl_Reader",
+  "all_models_contain_solids": true,
+  "height_review_required": [
+    "C0603C104K5RACTU",
+    "C0805C475K4RACTU"
+  ],
+  "native_Altium_binding": "Embedded STEP models bound in Footprints.PcbLib and PCB_4Layers.PcbDoc for all 70 physical components / 38 articles; 30 unique models and 6 separate footprint variants",
+  "mechanical_placement_validation": "Rotation, offsets, connector pin coordinates and IC pin-1 markers checked from source STEP geometry. Native Altium visual validation not performed.",
+  "coverage": "All 70 physical schematic/PCB components (38 part numbers) have embedded STEP bindings; 4 NPTH mounting holes need no model.",
+  "local_STEP_part_numbers": 38,
+  "total_physical_part_numbers": 38,
+  "remaining_part_numbers": [],
+  "remaining_download_pages": {},
+  "manufacturer_Phoenix_SHA256_check": "PASS: matches published 38082544220d872392e41621f02465ebc8078455768417fac7351a1ce0eb1872",
+  "bound_physical_components": 70,
+  "unique_embedded_library_models": 30,
+  "board_model_bodies": 70,
+  "binding_checks": "PASS; see Live-Verification.json"
+}

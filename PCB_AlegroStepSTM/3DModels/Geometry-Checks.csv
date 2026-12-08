@@ -1,0 +1,37 @@
+﻿Part,Footprint,STEP X size mm,STEP Y size mm,STEP Z size mm,Top above mounting plane mm,Footprint catalogue height mm,Solid count,Notes
+EEU-FC1H100L,CAPPRD200W50D500H1200,5.0,28.0,5.0,11.0,,5,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+EEU-FR1C471,CAPPRD350W60D800H1150,8.0,28.5,8.0,11.5,11.5,5,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+B4B-XH-A(LF)(SN),CON250P_JST_B4BXH_4,12.4,10.4,5.75,7.0,7,5,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+USB4105-GF-A,CON_GCT_USB4105_GF_A,8.94,4.41,7.71,3.31,3.31,44,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+PTS645SM43SMTR92 LFS,SW_CK_PTS645SM43SMTR92,9.0,4.3,6.0,4.3,4.3,6,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+SS14-E3/61T,DIOM5428X250N,5.1054,2.286,2.667,2.286,2.5,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+LTST-C190KGKT,LEDC1608X90N,1.6,0.8,0.8,0.8,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+STM32F103CBT6,QFP50P900X900X160-48N,9.0,1.479735,9.0,1.482253,1.6,1,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+DMN6075S-7,SOT95P240X110-3N,2.4,1.2,2.9,1.2,,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+AO3401A,SOT95P280X145-3N,2.8,1.25,2.9,1.25,1.45,5,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+TPS7A2433DBVR,SOT95P280X145-5N,2.8,1.45,2.9,1.45,1.45,7,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+USBLC6-2SC6,SOT95P280X145-6N,2.895598,1.185496,2.8,1.183013,1.45,1,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+C0603C102J5GACTU,CAPC1608X90N_3D_7AB261,1.6,0.87,0.8,0.87,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+C0603C104K5RACTU,CAPC1608X90N,1.6,0.95,0.8,0.95,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json. Model top exceeds footprint catalogue height; confirm source model and catalogue before import.
+C0603C105K4RACTU,CAPC1608X90N_3D_B99494,1.6,0.9,0.8,0.9,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+C0603C472K5RACTU,CAPC1608X90N_3D_CF8B44,1.6,0.87,0.8,0.87,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+C0805C475K4RACTU,CAPC2012X140N,2.0,1.45,1.25,1.45,1.4,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json. Model top exceeds footprint catalogue height; confirm source model and catalogue before import.
+BLM18PG471SN1D,INDC1608X95N,1.6,0.95,0.8,0.95,0.95,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-07100KL,RESC1608X55N,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-07130KL,RESC1608X55N_3D_C72606,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-071K5L,RESC1608X55N,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-071ML,RESC1608X55N,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-0747KL,RESC1608X55N_3D_6DEF13,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-075K1L,RESC1608X55N,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-0768KL,RESC1608X55N_3D_6DEF13,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RT0603BRD0710KL,RESC1608X55N_3D_6DEF13,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RT0603BRD07174KL,RESC1608X55N_3D_C72606,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+ERJ-8BQFR43V,RESC3216X70N,3.2,0.6,1.6,0.6,0.7,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+ABM3-8.000MHZ-D2Y-T,XTAL_ABRACON_ABM3_500X320,5.0,1.30254,3.2,1.3,1.5,1,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+LTC4365ITS8#TRMPBF,SOT65P280X100-8N,2.8,1.0,2.9,1.0,,10,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+C0603C270J5GACTU,CAPC1608X90N_3D_7AB261,1.6,0.87,0.8,0.87,0.9,3,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+RC0603FR-0710KL,RESC1608X55N,1.6,0.55,0.8,0.55,0.55,4,Original STEP axes retained; these catalogue models have vertical Y. Altium body rotation and translation saved; see Binding-Map.json.
+MF-MSMF160/24X-2,FUSE_BOURNS_MFMSMF07530,3.24,1.15,4.6,See Binding-Map.json,1.3,1,Manufacturer STEP; -2 is packaging suffix. Original axes retained; full envelope includes leads. Altium model binding saved.
+1711725,CON508P_PHOENIX1711725_2,10.73,11.18,23.300009,See Binding-Map.json,18,7,Manufacturer simplified STEP; CAD data download. Original axes retained; full envelope includes leads. Altium model binding saved.
+A3906SESTR-T,QFN50P400X400X80-21N,4.02,4.02,0.83,See Binding-Map.json,,21,EasyEDA/LCSC assigned generic package; not verified manufacturer-authored. Original axes retained; Altium alignment saved.
+SMAJ12CA,DIOM5428X250N_3D_D0C60A,5.2,2.5,2.1,See Binding-Map.json,,14,EasyEDA/LCSC assigned generic package; not verified manufacturer-authored. Original axes retained; Altium alignment saved.

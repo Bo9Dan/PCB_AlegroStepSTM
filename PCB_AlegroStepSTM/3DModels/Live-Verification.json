@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "part_numbers": 38,
+  "schematic_components": 70,
+  "schematic_units": 71,
+  "PCB_3D_bodies": 70,
+  "used_footprints": 30,
+  "library_STEP_blobs": 30,
+  "PCB_STEP_variants": 34,
+  "checks": [
+    "Embedded STEP SHA256 and Altium weighted checksums match sources",
+    "All library names and model references resolve",
+    "Every physical schematic and PCB component resolves to the matching STEP",
+    "Schematic graphics, wiring, pins and electrical metadata preserved",
+    "PCB body rotations resolve to corresponding embedded variant"
+  ],
+  "native_Altium_view": "Not checked"
+}

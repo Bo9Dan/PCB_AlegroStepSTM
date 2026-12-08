@@ -1,0 +1,558 @@
+[
+  {
+    "part": "61300311121",
+    "original_footprint": "HDR254P_1X3_W61300311121",
+    "footprint": "HDR254P_1X3_W61300311121",
+    "model_id": "{900F7C37-0F2F-453B-B372-C622A63716FA}",
+    "sha256": "fd833262fe4ed2ea9415bd742602dbb69b78bf46a3779289540c20dfc545efcd",
+    "transform": "Original manufacturer placement retained"
+  },
+  {
+    "part": "61300511121",
+    "original_footprint": "HDR254P_1X5_W61300511121",
+    "footprint": "HDR254P_1X5_W61300511121",
+    "model_id": "{B1FAA726-AEB7-491E-98CD-0651080AB3C0}",
+    "sha256": "cf81f564cb42f58b93f31e584ccc1889fc04e292111267e7b1c7134b2d324439",
+    "transform": "Original manufacturer placement retained"
+  },
+  {
+    "part": "EEU-FC1H100L",
+    "original_footprint": "CAPPRD200W50D500H1200",
+    "footprint": "CAPPRD200W50D500H1200",
+    "model_id": "{BC1A6B9D-42AB-5E7E-90A5-EEDA12DF1632}",
+    "sha256": "9cc43b44bf29ecaa08709360bbcef23d14611d4c73ba87be1e17a58c0e2e3fa8",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "EEU-FR1C471",
+    "original_footprint": "CAPPRD350W60D800H1150",
+    "footprint": "CAPPRD350W60D800H1150",
+    "model_id": "{8EE091CF-8540-5E5F-ACB8-886E174EA59C}",
+    "sha256": "62c2677b01bbf38ab648dfdae25d6caced63c47956bd193f0ffc4825a025f510",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "B4B-XH-A(LF)(SN)",
+    "original_footprint": "CON250P_JST_B4BXH_4",
+    "footprint": "CON250P_JST_B4BXH_4",
+    "model_id": "{3040D35E-01B0-5EA0-AF7C-14C8D9249C6C}",
+    "sha256": "c22356e4c47ec36382a3107a9f56217b36010d113fb7669202a8bed60b1feffd",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 180,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "1711725",
+    "original_footprint": "CON508P_PHOENIX1711725_2",
+    "footprint": "CON508P_PHOENIX1711725_2",
+    "model_id": "{82160EEE-67CE-5871-873E-67FCC6399115}",
+    "sha256": "38082544220d872392e41621f02465ebc8078455768417fac7351a1ce0eb1872",
+    "transform": {
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "tx": -5.08,
+      "ty": -5.6,
+      "tz": 0
+    }
+  },
+  {
+    "part": "USB4105-GF-A",
+    "original_footprint": "CON_GCT_USB4105_GF_A",
+    "footprint": "CON_GCT_USB4105_GF_A",
+    "model_id": "{031A28DD-E15A-5697-95EF-0F95FB0F61F8}",
+    "sha256": "667e590caeaca49193e1adc6a9f3f1cbcb539c1f24664c85091d3e8cbd12bb70",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": -1.08,
+      "tz": 0
+    }
+  },
+  {
+    "part": "PTS645SM43SMTR92 LFS",
+    "original_footprint": "SW_CK_PTS645SM43SMTR92",
+    "footprint": "SW_CK_PTS645SM43SMTR92",
+    "model_id": "{00B3569A-4AB5-55D1-92DD-092D865997A2}",
+    "sha256": "16d6f3d6fbeb254a29f89ccd3c1e74c7b7b952c75ff240f0c24b2a589cd6d5ab",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "SMAJ12CA",
+    "original_footprint": "DIOM5428X250N",
+    "footprint": "DIOM5428X250N_3D_D0C60A",
+    "model_id": "{DACB7320-3412-5C01-83DA-D62B3D0746B2}",
+    "sha256": "d0c60a46bafb1d018c8adbb21e963ea658579e0245910440261996d0844a1838",
+    "transform": {
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0.1
+    }
+  },
+  {
+    "part": "SS14-E3/61T",
+    "original_footprint": "DIOM5428X250N",
+    "footprint": "DIOM5428X250N",
+    "model_id": "{1EFBE33F-6700-5D1A-8BEC-EACC597F8187}",
+    "sha256": "e876931d7beb6cda2b0f5a51607177cb7b41d358d2efa475943bb537050f4b18",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "LTST-C190KGKT",
+    "original_footprint": "LEDC1608X90N",
+    "footprint": "LEDC1608X90N",
+    "model_id": "{4B5E554C-EC29-5AAE-80CB-421CC560DCF0}",
+    "sha256": "ccb309eb1cf2cf48e240f0f8a560aec59c37a2fe42c3578d37f5f2d9d9711884",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "A3906SESTR-T",
+    "original_footprint": "QFN50P400X400X80-21N",
+    "footprint": "QFN50P400X400X80-21N",
+    "model_id": "{DC71D59E-D5AD-5C77-A110-12794940B599}",
+    "sha256": "c4731387ea33e4e00f6997697bdc516af29a6d6dc70982238f2aed9a541697c3",
+    "transform": {
+      "rx": 0,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": -0.01
+    }
+  },
+  {
+    "part": "STM32F103CBT6",
+    "original_footprint": "QFP50P900X900X160-48N",
+    "footprint": "QFP50P900X900X160-48N",
+    "model_id": "{E5085DCB-D92F-528C-A49B-653441AD0267}",
+    "sha256": "902d1f9803611ee67516352e1a907ad43c1183fabbd9d14ab5dcea1a7909fb4e",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 270,
+      "tx": 0,
+      "ty": 3.5,
+      "tz": -0.00252
+    }
+  },
+  {
+    "part": "LTC4365ITS8#TRMPBF",
+    "original_footprint": "SOT65P280X100-8N",
+    "footprint": "SOT65P280X100-8N",
+    "model_id": "{254B8913-7097-5D74-9DB1-DAE675BAF76B}",
+    "sha256": "e9275173bfa01989b56f8069a705db8fac402c3ea604a2646f0f16758095a8d0",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "DMN6075S-7",
+    "original_footprint": "SOT95P240X110-3N",
+    "footprint": "SOT95P240X110-3N",
+    "model_id": "{090D474F-DAC5-5954-A998-3BD97E52894F}",
+    "sha256": "35d74f93a70b98e904855dd4493dbc199b9b5362323ee94fea3d35045d5460ed",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "AO3401A",
+    "original_footprint": "SOT95P280X145-3N",
+    "footprint": "SOT95P280X145-3N",
+    "model_id": "{E3433D83-E900-57AF-9C2E-270536E2BBD6}",
+    "sha256": "3098cd1af6370efcd836aadd6d295b31b4347a9bfe729fd07fa934712d85fbaf",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "TPS7A2433DBVR",
+    "original_footprint": "SOT95P280X145-5N",
+    "footprint": "SOT95P280X145-5N",
+    "model_id": "{2F53DF45-550F-5129-8731-DF66803E4BC7}",
+    "sha256": "2db36240c0d2f95ef1eb394a4da58912c347ad61f2d1b935e49e6f612c7cd0b2",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "USBLC6-2SC6",
+    "original_footprint": "SOT95P280X145-6N",
+    "footprint": "SOT95P280X145-6N",
+    "model_id": "{80E2F2BA-2680-55FB-95A3-E4B87335E182}",
+    "sha256": "ba9b9b2b2993ac43faed491277ae3b1b96d7e324513c6494ff23fb17e091fe57",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 270,
+      "tx": 0,
+      "ty": 1.447799,
+      "tz": 0.002483
+    }
+  },
+  {
+    "part": "C0603C102J5GACTU",
+    "original_footprint": "CAPC1608X90N",
+    "footprint": "CAPC1608X90N_3D_7AB261",
+    "model_id": "{848E91D7-3326-537B-B1D6-8A40735C5F7F}",
+    "sha256": "7ab26107f370b4d187841f45b977edcadb06869008618503c85f625aafeefcff",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "C0603C104K5RACTU",
+    "original_footprint": "CAPC1608X90N",
+    "footprint": "CAPC1608X90N",
+    "model_id": "{5007B2BA-83D6-5CA9-BF50-B02A1681084E}",
+    "sha256": "27f9efdb7c17e9d07e961c2b4bbf77ab5a92c84fac47e0263feb12882a56716a",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "C0603C105K4RACTU",
+    "original_footprint": "CAPC1608X90N",
+    "footprint": "CAPC1608X90N_3D_B99494",
+    "model_id": "{F96D559A-26BB-5180-BE50-AAB345DF4EC3}",
+    "sha256": "b9949403d7762b4e08597e338bdf08c520e23e52b5d9c8813831b082446cdd06",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "C0603C270J5GACTU",
+    "original_footprint": "CAPC1608X90N",
+    "footprint": "CAPC1608X90N_3D_7AB261",
+    "model_id": "{848E91D7-3326-537B-B1D6-8A40735C5F7F}",
+    "sha256": "7ab26107f370b4d187841f45b977edcadb06869008618503c85f625aafeefcff",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "C0603C472K5RACTU",
+    "original_footprint": "CAPC1608X90N",
+    "footprint": "CAPC1608X90N_3D_CF8B44",
+    "model_id": "{EFCEFDB9-7C47-541F-8DAE-E817ACF3D5BC}",
+    "sha256": "cf8b446750cafd5ffe4c37a62e6cbba32d26c35364d8378cb4bd66f3bebd61b2",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "C0805C475K4RACTU",
+    "original_footprint": "CAPC2012X140N",
+    "footprint": "CAPC2012X140N",
+    "model_id": "{1335F0D0-9B28-560A-8F96-634DA8E6E859}",
+    "sha256": "e74a9bee2dc1eaf8ac3b63f418056a05d93ba463859cc54c6306d1658e5cf633",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "MF-MSMF160/24X-2",
+    "original_footprint": "FUSE_BOURNS_MFMSMF07530",
+    "footprint": "FUSE_BOURNS_MFMSMF07530",
+    "model_id": "{8A9DA625-04CB-52E8-9684-D9035E09A7E2}",
+    "sha256": "b561bc7163d1f22d26d72963518e92dcb350936d7a6c4fc907422daf19925652",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 90,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "BLM18PG471SN1D",
+    "original_footprint": "INDC1608X95N",
+    "footprint": "INDC1608X95N",
+    "model_id": "{C0AE8E65-04EB-5A64-9E9A-EEF78D4D7757}",
+    "sha256": "0c9127bb1312948f35036a44c6813492dc063e865b6f1ec226d20d6c0ea7acaa",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-07100KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N",
+    "model_id": "{0A502815-CA0A-5734-A13B-E9219A1E5A3F}",
+    "sha256": "b9fd017647cfeff2a0356f343ff07a9eb87a3b0a6efa4c32527fe1038ab3e84d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-0710KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N",
+    "model_id": "{0A502815-CA0A-5734-A13B-E9219A1E5A3F}",
+    "sha256": "b9fd017647cfeff2a0356f343ff07a9eb87a3b0a6efa4c32527fe1038ab3e84d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-07130KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N_3D_C72606",
+    "model_id": "{2E8144FB-1D63-5788-ABB3-D2481455B21F}",
+    "sha256": "c726061db905088ee5991642d9bb68a8caeb3826ad07b43d7b90d21acd5385fb",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-071K5L",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N",
+    "model_id": "{0A502815-CA0A-5734-A13B-E9219A1E5A3F}",
+    "sha256": "b9fd017647cfeff2a0356f343ff07a9eb87a3b0a6efa4c32527fe1038ab3e84d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-071ML",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N",
+    "model_id": "{0A502815-CA0A-5734-A13B-E9219A1E5A3F}",
+    "sha256": "b9fd017647cfeff2a0356f343ff07a9eb87a3b0a6efa4c32527fe1038ab3e84d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-0747KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N_3D_6DEF13",
+    "model_id": "{80962990-9D1C-5183-B084-6B1CC2B8E851}",
+    "sha256": "6def13fd214f499ede44ac2236b8ec37579df8b1cf0fb8a264bf7e752d3b70c0",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-075K1L",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N",
+    "model_id": "{0A502815-CA0A-5734-A13B-E9219A1E5A3F}",
+    "sha256": "b9fd017647cfeff2a0356f343ff07a9eb87a3b0a6efa4c32527fe1038ab3e84d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RC0603FR-0768KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N_3D_6DEF13",
+    "model_id": "{80962990-9D1C-5183-B084-6B1CC2B8E851}",
+    "sha256": "6def13fd214f499ede44ac2236b8ec37579df8b1cf0fb8a264bf7e752d3b70c0",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RT0603BRD0710KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N_3D_6DEF13",
+    "model_id": "{80962990-9D1C-5183-B084-6B1CC2B8E851}",
+    "sha256": "6def13fd214f499ede44ac2236b8ec37579df8b1cf0fb8a264bf7e752d3b70c0",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "RT0603BRD07174KL",
+    "original_footprint": "RESC1608X55N",
+    "footprint": "RESC1608X55N_3D_C72606",
+    "model_id": "{2E8144FB-1D63-5788-ABB3-D2481455B21F}",
+    "sha256": "c726061db905088ee5991642d9bb68a8caeb3826ad07b43d7b90d21acd5385fb",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "ERJ-8BQFR43V",
+    "original_footprint": "RESC3216X70N",
+    "footprint": "RESC3216X70N",
+    "model_id": "{04F0FDFF-C0A3-53A6-8C25-E89ABBAB0851}",
+    "sha256": "ef29040d3e312a508cbef8279e57c9148cc71a7ffb2fa6afa7575f2b2b5bbe3d",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  },
+  {
+    "part": "ABM3-8.000MHZ-D2Y-T",
+    "original_footprint": "XTAL_ABRACON_ABM3_500X320",
+    "footprint": "XTAL_ABRACON_ABM3_500X320",
+    "model_id": "{77C06DDF-7C38-5ECD-8B8F-8119FC7BA5ED}",
+    "sha256": "c7a2f90ade61192bbee3e605b0fe3499115e814bce957a1776466c6e91d8369c",
+    "transform": {
+      "rx": 90,
+      "ry": 0,
+      "rz": 0,
+      "tx": 0,
+      "ty": 0,
+      "tz": 0
+    }
+  }
+]
